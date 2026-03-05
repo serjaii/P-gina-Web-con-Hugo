@@ -1,6 +1,6 @@
 ---
 title: About Me
-description: A little about who I am and what I do
+description: "Sergio Jiménez - Systems and Network Administrator. 2nd year ASIR student at IES Gonzalo Nazareno. Specialized in Linux, Oracle, PostgreSQL, Cisco, and DevOps."
 ---
 
 Hello! My name is Sergio Jiménez, currently studying 2nd year of ASIR at IES Gonzalo Nazareno. I am passionate about networks and systems.

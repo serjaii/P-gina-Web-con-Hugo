@@ -4,6 +4,7 @@ author: "Sergio Jiménez"
 date: "2025-12-02"
 categories: ["Linux", "Debian", "Automation", "DevOps"]
 tags: ["debian", "preseed", "xorriso", "bash", "uefi", "bios", "network-install"]
+description: "Creación de una ISO de instalación desatendida para Debian 13 (Trixie) con preseed. Automatización de particionamiento, usuarios y paquetes. Compatible BIOS y UEFI con arranque PXE por red."
 image: "cover.jpg"
 ---
 

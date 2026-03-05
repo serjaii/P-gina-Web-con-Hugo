@@ -4,6 +4,7 @@ author: "Sergio Jiménez"
 date: "2025-12-02"
 categories: ["Linux", "Debian", "Automation", "DevOps"]
 tags: ["debian", "preseed", "xorriso", "bash", "uefi", "bios", "network-install"]
+description: "Creating an unattended automated installation ISO for Debian 13 (Trixie) using preseed. Partitioning, user config, and custom packages on BIOS and UEFI."
 image: "cover.jpg"
 ---
 

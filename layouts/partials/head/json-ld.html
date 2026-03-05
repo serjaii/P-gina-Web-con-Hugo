@@ -1,0 +1,41 @@
+{{ if .IsHome }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "{{ .Site.Title }}",
+  "url": "{{ .Site.BaseURL }}",
+  "description": "{{ .Site.Params.description | default .Site.Title }}",
+  "author": {
+    "@type": "Person",
+    "name": "{{ .Site.Params.sidebar.subtitle | default "Sergio Jiménez" }}"
+  }
+}
+</script>
+{{ else if .IsPage }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "{{ .Title }}",
+  "datePublished": "{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}",
+  "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}",
+  "author": {
+    "@type": "Person",
+    "name": "{{ .Params.author | default "Sergio Jiménez" }}"
+  },
+  "description": "{{ .Description | default .Summary | plainify | truncate 160 }}",
+  {{ if .Params.image }}
+  "image": "{{ .Params.image | absURL }}",
+  {{ end }}
+  "publisher": {
+    "@type": "Organization",
+    "name": "{{ .Site.Title }}",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "{{ .Site.Params.favicon | absURL }}"
+    }
+  }
+}
+</script>
+{{ end }}

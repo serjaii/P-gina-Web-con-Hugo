@@ -4,6 +4,7 @@ author: "Sergio Jiménez"
 date: "2025-12-03"
 categories: ["Base de Datos", "Oracle", "PostgreSQL", "Networking", "DevOps"]
 tags: ["oracle", "postgresql", "dblink", "odbc", "heterogeneous-services", "oracle-fdw"]
+description: "Interconexión de servidores Oracle y PostgreSQL: Database Links, dblink, ODBC con Heterogeneous Services y oracle_fdw. Consultas distribuidas entre bases de datos heterogéneas."
 image: "cover.png"
 ---
 

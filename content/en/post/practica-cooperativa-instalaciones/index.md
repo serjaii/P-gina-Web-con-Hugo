@@ -4,6 +4,7 @@ author: "Sergio Jiménez, José María Oteo, David Dorante"
 date: "2025-12-09"
 categories: ["Database", "Oracle", "MariaDB", "PostgreSQL", "MongoDB", "DevOps"]
 tags: ["oracle", "mysql", "postgresql", "mongodb", "neo4j", "redis", "cassandra", "memcached", "couchdb"]
+description: "Comprehensive guide to installing and configuring Oracle 21c, PostgreSQL, MariaDB, and MongoDB on Debian 13. Includes database creation, users, remote connections, and client-server deployment."
 image: "cover.png"
 ---
 

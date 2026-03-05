@@ -1,8 +1,14 @@
-baseURL: "http://sergiojimenez.org/"
+baseURL: "https://sergiojimenez.org/"
 languageCode: es-es
 theme: hugo-theme-stack
 title: SerjAii
 defaultContentLanguage: es
+enableRobotsTXT: true
+
+sitemap:
+  changefreq: monthly
+  filename: sitemap.xml
+  priority: 0.5
 languages:
   es:
     contentDir: content/es
