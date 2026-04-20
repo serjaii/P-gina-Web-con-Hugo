@@ -13,6 +13,8 @@ Esta plataforma no es un simple sistema web. Su backend, construido en **Python 
 
 A continuación, exploro las características principales y las decisiones de diseño que dan vida a este ecosistema deportivo.
 
+![Tabla de Clasificación](standings.png)
+
 ## 1. Arquitectura API-First y Capa de Servicios
 
 Uno de los principales objetivos del proyecto fue garantizar la escalabilidad y limpieza del código. Para conseguirlo, la aplicación se diseñó siguiendo el patrón **Service Layer (Capa de Servicios)**.
@@ -38,6 +40,8 @@ Como resultado, la app destaca automáticamente a los jugadores que están "en r
 La administración del sistema no es solo texto y tablas. Para el sorteo de fases de grupos y eliminatorias, se diseñó un módulo visual asíncrono utilizando JavaScript puro. Este sistema emula un sorteo real estilo "Champions League":
 *   Las "bolas" se extraen virtualmente mediante cálculos de probabilidad y animaciones en tiempo real.
 *   A medida que el sorteo avanza visualmente, se comunican llamadas AJAX asíncronas con la API para que Django genere los emparejamientos y cuadrantes (*brackets*) subyacentes de la competición.
+
+![Panel de Administración](admin.png)
 
 ## 3. Retención de Usuarios: Push Notifications
 

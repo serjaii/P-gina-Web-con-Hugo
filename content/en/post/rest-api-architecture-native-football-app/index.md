@@ -13,6 +13,8 @@ This platform isn't merely a web system. Its backend, built with **Python and Dj
 
 Below, I explore the core features and design decisions that bring this sports ecosystem to life.
 
+![Standings Table](standings.png)
+
 ## 1. API-First Architecture and Service Layer
 
 One of the project's primary objectives was to guarantee scalability and code cleanliness. To achieve this, the application was architected following the **Service Layer** pattern.
@@ -38,6 +40,8 @@ As a result, the app automatically highlights players who are "on fire" by addin
 System administration shouldn't just be text and tables. For group stage and knockout draws, an asynchronous visual module was built using plain JavaScript. This system emulates a real "Champions League" style draw:
 *   Virtual "balls" are drawn using probability calculations and real-time animations.
 *   As the draw visually progresses, asynchronous AJAX calls communicate with the API so Django can generate the underlying match pairings and tournament brackets behind the scenes.
+
+![Admin Panel](admin.png)
 
 ## 3. User Retention: Push Notifications
 
